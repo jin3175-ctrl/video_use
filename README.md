@@ -1,3 +1,5 @@
+> 원본: https://github.com/wonhp1/video_use (김경원 · MIT) — 1인 사업 자동화 시스템 과정 수업에서 쓰려고 원본 그대로 옮겨 둔 사본입니다.
+
 # 비디오유즈 https://github.com/wonhp1/video_use
 
 **기본은 무료 / 로컬 / API 키 0개.** Windows와 macOS(Linux 포함) 모두에서 편집 프로그램 없이 또는 기존 NLE(Premiere / CapCut / Final Cut) 안에서 AI로 영상을 편집합니다.
